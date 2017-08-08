@@ -17,7 +17,7 @@ Its features are:
 Examples shows more than words, so below are some usecases to learn by example how to use it.
 
 ### Csv reading examples:
-> - Quick file reading.
+> - <a href="https://github.com/apercova/QuickCsv/wiki/quick-file-reading">Quick file reading.</a>
 > - Custom delimiter and quote characters.
 > - Reusing a reader.
 > - Using LineNumberReaderIterator
@@ -25,6 +25,6 @@ Examples shows more than words, so below are some usecases to learn by example h
 > - Reading a big file (process and forget)
   
 ### Csv reading examples:
-> - Quick file writing.
+> - <a href="https://github.com/apercova/QuickCsv/wiki/quick-file-writing">Quick file writing.</a>
 > - Custom delimiter and quote characters.
 > - Reusing a writer.
