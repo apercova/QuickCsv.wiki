@@ -11,10 +11,14 @@ If you find useful you may be interested on share it or take it for your own. It
 > - Support for lazy reading by iterating over a BufferedReader. It's very useful for handling big files ;) .
 > - Java 1.5+ compliant. I encourage you to use a newer JRE/JDK version but if you need an older one it should also work.
   
-#### Check out the API <a href="https://apercova.github.io/QuickCsv/apidocs/">here!<a/>  
+#### Check out the API <a href="https://apercova.github.io/QuickCsv/apidocs/">Here!<a/>  
  
-> Examples shows more than words, so below are some use cases to learn by example. 
-
+> Examples shows more than words, so below are some use cases to learn by example.  
+  
+### Setup: 
+> - <a href="#">Setup on local Maven repository.</a>
+> - <a href="#">Setup on Maven project.</a>
+  
 ### Csv reading examples:
 > - <a href="https://github.com/apercova/QuickCsv/wiki/quick-file-reading">Quick file reading.</a>
 > - <a href="#">Custom delimiter and quote characters.</a>
