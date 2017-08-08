@@ -1,15 +1,15 @@
-# Welcome to the QuickCsv wiki!
+# Welcome to QuickCsv!
 
-QuickCsv library is intended to be a fast, quick and easy of use alternative for handling comma-separated values (CSV) as described in RFC 4180.  
-There is no special motivation to do another Java CSV library appart of a lot of at coding it.
-If you find useful you may be interested on share it, It's free!.  
+QuickCsv is a fast, quick and easy-of-use alternative for handling comma-separated values (CSV) in java language as described in <a href="https://tools.ietf.org/html/rfc4180">RFC 4180</a>.  
+There is no special motivation to do yet another Java CSV library except for a lot of fun at coding it.  
+If you find useful you may be interested on share it or take it for your own. It's free!.  
   
 ### Its features are:  
   
 > - Reading and writing CSV files in compliance with RFC 4180.
-> - Allows to define custom delimiter and quote characters.
+> - Allowing to define custom delimiter and quote characters.
 > - Support for lazy reading by iterating over a BufferedReader. It's very useful for handling big files ;) .
-> - Java 1.5+ compatible. I encourage you to use a newer JRE/JDK version but if you need an older one it should also work.
+> - Java 1.5+ compliant. I encourage you to use a newer JRE/JDK version but if you need an older one it should also work.
   
 #### Check out the API <a href="https://apercova.github.io/QuickCsv/apidocs/">here!<a/>  
  
@@ -17,13 +17,15 @@ If you find useful you may be interested on share it, It's free!.
 
 ### Csv reading examples:
 > - <a href="https://github.com/apercova/QuickCsv/wiki/quick-file-reading">Quick file reading.</a>
-> - Custom delimiter and quote characters.
-> - Reusing a reader.
-> - Using LineNumberReaderIterator
-> - Using for each loop
-> - Reading a big file (process and forget)
+> - <a href="#">Custom delimiter and quote characters.</a>
+> - <a href="#">Reusing a reader.</a>
+> - <a href="#">Using LineNumberReaderIterator.</a>
+> - <a href="#">Using for each loop.</a>
+> - <a href="#">Reading a big file (process and forget).</a>
+> - <a href="#">Single-Class CSV reader</a> (*If you need only this*).
   
 ### Csv reading examples:
 > - <a href="https://github.com/apercova/QuickCsv/wiki/quick-file-writing">Quick file writing.</a>
-> - Custom delimiter and quote characters.
-> - Reusing a writer.
+> - <a href="#">Custom delimiter and quote characters.</a>
+> - <a href="#">Reusing a writer.</a>
+> - <a href="#">Single-Class CSV writer</a> (*If you need only this*).
