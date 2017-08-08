@@ -1,1 +1,1 @@
-![](https://openclipart.org/download/169752/file-icon-csv.svg)
+![](https://openclipart.org/download/169752/file-icon-csv.svg | width=48)
