@@ -13,9 +13,9 @@ import java.nio.charset.Charset;
 import java.util.List;
 import java.util.logging.Level;
 import java.util.logging.Logger;
-import com.quickcsv.CsvReader;
-import com.quickcsv.CsvReaderException;
-import com.quickcsv.util.IterableLineNumberReader;
+import com.apercova.quickcsv.CsvReader;
+import com.apercova.quickcsv.CsvReaderException;
+import com.apercova.quickcsv.util.IterableLineNumberReader;
 ```
 > - java up to 1.6...
 ```java
