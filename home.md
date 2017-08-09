@@ -12,12 +12,36 @@ If you find useful you may be interested on share it or take it for your own. It
 > - Java 1.5+ compliant. I encourage you to use a newer JRE/JDK version but if you need an older one it should also work.
   
 #### Check out the API <a href="https://apercova.github.io/QuickCsv/apidocs/">Here!<a/>  
- 
-> Examples shows more than words, so below are some use cases to learn by example.  
+
   
-### Setup: 
-> - <a href="#">Setup on local Maven repository.</a>
-> - <a href="#">Setup on Maven project.</a>
+## Setting it Up
+### Setup on local /.m2 repository
+> At the moment, QuickCsv is not available on Maven Central.  
+
+To setup on your local repository, you need to follow this steps:
+
+> - <a href="https://github.com/apercova/QuickCsv.git" >Clone</a> or <a href="https://github.com/apercova/QuickCsv/archive/master.zip">download</a> the repository.  
+> - Unzip the content in case of download.
+> - Change your current directory to the ***QuickCsv*** dir.
+> - Execute:  
+```bash
+        $ mvn clean install
+```
+
+***
+### Setup on Maven project
+
+Add the dependency in your pom.xml  
+```xml
+ 	<dependency>
+  		<groupId>com.apercova</groupId>
+  		<artifactId>quickcsv</artifactId>
+  		<version>1.0.17.8</version>
+  	</dependency>
+```
+
+*** 
+> Examples shows more than words, so below are some use cases to learn by example.  
   
 ### Csv reading examples:
 > - <a href="https://github.com/apercova/QuickCsv/wiki/quick-file-reading">Quick file reading.</a>
