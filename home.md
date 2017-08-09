@@ -21,10 +21,10 @@ If you find useful you may be interested on share it or take it for your own. It
   
 ### Csv reading examples:
 > - <a href="https://github.com/apercova/QuickCsv/wiki/quick-file-reading">Quick file reading.</a>
-> - <a href="https://github.com/apercova/QuickCsv/wiki/Custom-delimiter-and-quotation">Custom delimiter and quote characters.</a>
-> - <a href="#">Reusing a reader.</a>
+> - <a href="https://github.com/apercova/QuickCsv/wiki/Custom-delimiter-and-quotation">Custom delimiter and quotation characters.</a>
+> - <a href="https://github.com/apercova/QuickCsv/wiki/Reusing-a-reader">Reusing a reader.</a>
 > - <a href="https://github.com/apercova/QuickCsv/wiki/Iterator-and-enhaced-for-loop">Using Iterator and enhanced for loop.</a>
-> - <a href="#">Reading a big file (process and forget).</a>
+> - <a href="https://github.com/apercova/QuickCsv/wiki/Lazy-Reading">Lazy-Reading (process and forget).</a>
 > - <a href="#">Single-Class CSV reader</a> (*If you need only this*).
   
 ### Csv reading examples:
