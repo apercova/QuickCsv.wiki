@@ -19,7 +19,7 @@ import com.apercova.quickcsv.CsvReaderException;
 
 public class QuickReading {
 
-	private static final Logger logger = Logger.getLogger(ReusingAReader.class.getCanonicalName());
+	private static final Logger logger = Logger.getLogger(QuickReading.class.getCanonicalName());
 	
 	public void read() {
 		
