@@ -1,9 +1,10 @@
-### Csv reader leverages on an IterableLineNumberReader for file line traversing.  
+### Csv reader leverages on an <a href="https://apercova.github.io/QuickCsv/apidocs/com/apercova/quickcsv/util/IterableLineNumberReader.html">IterableLineNumberReader</a> for file line traversing.
 This offers some capabilities for reading a file:  
 > - Use of iterator pattern.
 > - Use enhanced for loop.
 > - Limit the number of rows that will be read.
 > - Get line number when traverse the file.
+> - <a href="https://github.com/apercova/QuickCsv/wiki/Lazy-Reading/_edit">Lazy reading</a>
   
 > Note that if an exception occurs at iterating it won't be thrown because of the Iterator API definition. Instead, a Throwable list with souch excaptions is available to be read after iteration is complete.  
 
