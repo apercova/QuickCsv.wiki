@@ -1,7 +1,8 @@
-# Quick file reading
+### Reading a file the quickest way
+> Csv values are read as row list and each row is also a list of column values.
 ***
   
-## Reading a file the quickest way:
+
   
 > - First the imports...
 ```java
@@ -25,6 +26,7 @@ import com.apercova.quickcsv.util.IterableLineNumberReader;
                 new FileInputStream("CsvFile.csv"), 
                 Charset.forName("utf-8"));
         
+        //Values are read as a row list
         List<List<String>> values = CsvReader.read(reader);
         
     } catch (IOException e) {
@@ -49,6 +51,7 @@ import com.apercova.quickcsv.util.IterableLineNumberReader;
             Charset.forName("utf-8"))
         ) {
         
+        //Values are read as a row list
         List<List<String>> values = CsvReader.read(reader);
         
     } catch(IOException | CsvReaderException e) {
