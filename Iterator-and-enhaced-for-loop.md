@@ -4,7 +4,7 @@ This offers some capabilities for reading a file:
 > - Use enhanced for loop.
 > - Limit the number of rows that will be read.
 > - Get line number when traverse the file.
-> - <a href="https://github.com/apercova/QuickCsv/wiki/Lazy-Reading/_edit">Lazy reading</a>
+> - <a href="https://github.com/apercova/QuickCsv/wiki/Lazy-Reading">Lazy reading</a>
   
 > Note that if an exception occurs at iterating it won't be thrown because of the Iterator API definition. Instead, a Throwable list with souch excaptions is available to be read after iteration is complete.  
 
