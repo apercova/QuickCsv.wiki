@@ -1,4 +1,4 @@
-### You can create a CsvReader instance and reusing it on further readings.
+You can create a CsvReader instance and reusing it on further readings.
 ***
   
 ### Up to Java 1.6
