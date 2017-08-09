@@ -29,6 +29,6 @@
         }
     }
 ```
-### Using java 1.7+...
+### Using java 1.7+
 ```java
 ```
