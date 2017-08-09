@@ -1,5 +1,4 @@
-# Custom delimiter and quote characters.
-In a simple way you can st custom delimiter and quotation characters.
+### In a simple way you can st custom delimiter and quotation characters.
 ***
   
 > - The imports...
