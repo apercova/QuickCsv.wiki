@@ -1,4 +1,5 @@
-Csv reader leverages on an <a href="https://apercova.github.io/QuickCsv/apidocs/com/apercova/quickcsv/util/IterableLineNumberReader.html">IterableLineNumberReader</a> for file line traversing thus bringing the ability to lazy read file rows on demand.  
+### Csv reader leverages on an <a href="https://apercova.github.io/QuickCsv/apidocs/com/apercova/quickcsv/util/IterableLineNumberReader.html">IterableLineNumberReader</a> for file line traversing.
+This feature brings the ability to lazy read file rows on demand.  
 > Holding a single row reference just as it's being iterated and processed (process and forget) performs very well on large files.
 
 ***
