@@ -102,7 +102,7 @@ This offers some capabilities for reading a file:
         }
     }
 ```
-### Using java 1.7+...
+### Using java 1.7+
 > Iterator example:
 ```java
 ```
