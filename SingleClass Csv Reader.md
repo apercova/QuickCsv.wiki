@@ -12,12 +12,12 @@ import java.util.logging.Logger;
 
 public class SingleClassCsvReader {
 	
-	public static final Logger logger = Logger.getLogger(SingleClassCsvReader.class.getCanonicalName());
+    public static final Logger logger = Logger.getLogger(SingleClassCsvReader.class.getCanonicalName());
 
-	public static final char LF = '\n';
-	public static final char CR = '\r';
-	public static final char COMMA = ',';
-	public static final char DOUBLE_QUOTE = '"';
+    public static final char LF = '\n';
+    public static final char CR = '\r';
+    public static final char COMMA = ',';
+    public static final char DOUBLE_QUOTE = '"';
 	
     /**
      * Core implementation for reading csv-values from a {@link java.io.Reader}
@@ -50,7 +50,7 @@ public class SingleClassCsvReader {
             }
             return csv;
         }catch(Exception e){
-        	logger.severe(e.getMessage());
+            logger.severe(e.getMessage());
             throw e;
         }finally{
             if(buff != null){

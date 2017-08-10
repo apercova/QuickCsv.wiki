@@ -8,10 +8,10 @@ import java.util.logging.Logger;
 
 public class SingleClassCsvWriter {
 
-	public static final Logger logger = Logger.getLogger(SingleClassCsvWriter.class.getCanonicalName());
+    public static final Logger logger = Logger.getLogger(SingleClassCsvWriter.class.getCanonicalName());
 	
-	public static final char COMMA = ',';
-	public static final char DOUBLE_QUOTE = '"';
+    public static final char COMMA = ',';
+    public static final char DOUBLE_QUOTE = '"';
 	
     /**
      * Core implementation for writing csv-values from a list of values.
@@ -51,7 +51,7 @@ public class SingleClassCsvWriter {
             }
         }catch(Exception e){
             logger.severe(e.getMessage());
-        	throw e;
+            throw e;
         }
     }
 
