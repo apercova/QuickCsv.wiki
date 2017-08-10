@@ -4,7 +4,7 @@
 ```java
     Writer writer = null;
     try {
-        //Getting a reader for Countries.csv
+        //Getting a writer for Countries.csv
         writer = new BufferedWriter(new OutputStreamWriter(
                 new FileOutputStream("Countries.csv"), 
                 Charset.forName("utf-8")));
