@@ -21,7 +21,7 @@
         
         //Configuring CsvWriter
         csvWriter.to(writer)
-                 .withValues(values)
+                 .withLines(values)
                  .setAutoFlush(true);
         
         //Writing out values
@@ -35,7 +35,7 @@
         
         //Configuring CsvWiter (Reusing with diferent writer)
         csvWriter.to(writer)
-                 .withValues(values)
+                 .withLines(values)
                  .setAutoFlush(true);
         
         //Writing out values
