@@ -3,6 +3,7 @@
   
 ### Up to Java 1.6
 ```java
+    //Unique CsvReader for reusing
     CsvReader csvreader = null;
     Reader reader = null, reader2 = null;
     
@@ -65,6 +66,7 @@
                     new FileInputStream("CsvFileTwo.csv"), 
                     Charset.forName("utf-8"));
         
+        //Unique CsvReader for reusing        
         CsvReader csvreader = new CsvReader().from(reader);
         ){
         
