@@ -57,7 +57,7 @@ This offers some capabilities for reading a file:
         }
     }
 ```
-> Enhanced for loop example:
+> Using enhanced for loop:
 ```java
     Reader reader = null;
     CsvReader csvReader = null;
@@ -104,9 +104,67 @@ This offers some capabilities for reading a file:
     }
 ```
 ### Using java 1.7+
-> Iterator example:
+> Using an iterator:
 ```java
+    try (
+        //Getting a reader for CsvFile.csv
+        Reader reader = new InputStreamReader(
+                new FileInputStream("CsvFile.csv"), 
+                Charset.forName("utf-8"));
+                CsvReader csvReader = new CsvReader(reader);
+        ){
+        //Max number of rows to be read
+        int maxRead = 2000;
+        
+        //Iterator example
+        int c = 0;
+        while(csvReader.hasNext() && c++ <= maxRead) {
+        
+            //Get next row/line from reader
+            List<String> nextRow = csvReader.next();
+            
+            //Get row/line number from reader
+            int rowNum = csvReader.getLineNumber();
+	        	
+            logger.info(String.format("Row #%d : %s", rowNum, nextRow));
+        }
+        
+        //Get suppressed exceptions
+        List<Throwable> suppressed = csvReader.getSuppressed();
+        
+    } catch (IOException e) {
+        logger.log(Level.SEVERE, "Can't perform reading", e);
+    }
 ```
-> Enhanced for loop example:
+> Using enhanced for loop:
 ```java
+    try (
+        //Getting a reader for CsvFile.csv
+        Reader reader = new InputStreamReader(
+                new FileInputStream("CsvFile.csv"), 
+                Charset.forName("utf-8"));
+	    		
+        CsvReader csvReader = new CsvReader(reader);
+        ){
+        //Max number of rows to be read
+        int maxRead = 2000;
+        
+        //Enhanced for loop example
+        int c = 0;
+        for(List<String> nextRow: csvReader) {
+            if(c++ > maxRead)
+                break;
+            
+            //Get row/line number from reader
+            int rowNum = csvReader.getLineNumber();
+            
+            logger.info(String.format("Row #%d : %s", rowNum, nextRow));       
+        }
+        
+        //Get suppressed exceptions
+        List<Throwable> suppressed = csvReader.getSuppressed();
+        
+    } catch (IOException e) {
+        logger.log(Level.SEVERE, "Can't perform reading", e);
+    }
 ```
