@@ -34,4 +34,20 @@
 ```
 ### Using java 1.7+
 ```java
+    try (
+        //Getting a reader for CsvFile.csv
+        Reader reader = new InputStreamReader(
+                new FileInputStream("CsvFile.csv"), 
+                Charset.forName("utf-8"));
+        ) {
+
+        //Custom delimiter an quotation chars from CsvCons
+        List<List<String>> values = CsvReader.read(reader, CsvCons.PIPE, CsvCons.SINGLE_QUOTE);
+        
+        //Custom delimiter an quotation chars from char values
+        values = CsvReader.read(reader, '|', '\'');
+        
+    } catch (IOException | CsvReaderException e) {
+        logger.log(Level.SEVERE, "Can't perform reading", e);
+    }
 ```
