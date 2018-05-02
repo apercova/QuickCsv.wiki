@@ -51,7 +51,7 @@ Add the dependency in your pom.xml
 > - <a href="https://github.com/apercova/QuickCsv/wiki/Lazy-Reading">Lazy-Reading (process and forget).</a>
 > - <a href="https://github.com/apercova/QuickCsv/wiki/SingleClass-Csv-Reader">Single-Class CSV reader</a> (*If you need only this*).
   
-### Csv reading examples:
+### Csv writing examples:
 > - <a href="https://github.com/apercova/QuickCsv/wiki/Quick-file-writing">Quick file writing.</a>
 > - <a href="https://github.com/apercova/QuickCsv/wiki/Custom-delimiter-and-quotation-writer">Custom delimiter and quote characters.</a>
 > - <a href="https://github.com/apercova/QuickCsv/wiki/Reusing-a-writer">Reusing a writer.</a>
